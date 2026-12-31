@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pefanis27.github.io/Artificial-Intelligence-Desktop-Pro/sitemap.xml

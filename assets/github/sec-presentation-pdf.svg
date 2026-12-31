@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 64" width="880" height="64" role="img" aria-label="Featured Illustrated Presentation (EL &amp; EN Editions), Εικονογραφημένη Παρουσίαση: Artificial Intelligence Desktop Pro (Έκδοση 3)">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#071a3f" />
+      <stop offset="55%" stop-color="#030c20" />
+      <stop offset="100%" stop-color="#07183a" />
+    </linearGradient>
+    <linearGradient id="bdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.90" />
+      <stop offset="50%" stop-color="#ffd666" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.46" />
+    </linearGradient>
+    <radialGradient id="gl" cx="6%" cy="50%" r="28%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="lineBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.92" />
+      <stop offset="65%" stop-color="#ffd666" stop-opacity="0.60" />
+      <stop offset="100%" stop-color="#ffd666" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="878.5" height="62.5" rx="14" fill="url(#bg)" stroke="url(#bdr)" stroke-width="1.3" />
+  <rect x="1.5" y="1.5" width="877" height="61" rx="13" fill="url(#gl)" />
+  <rect x="28" y="1" width="440" height="1.6" fill="url(#lineBeam)" />
+  <rect x="14" y="13" width="38" height="38" rx="10" fill="#00e5ff" fill-opacity="0.16" stroke="#00e5ff" stroke-opacity="0.68" stroke-width="1.2" />
+  <g transform="translate(23, 22)" fill="none" stroke="#00e5ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2.5A2 2 0 0 1 4 0.5h12v17H4a2 2 0 0 1-2-2z"/><path d="M6 5h7M6 8.5h7M6 12h4.5"/></g>
+  <text x="64" y="20" fill="#ffd666" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="9.1" font-weight="700" letter-spacing="1.4">ILLUSTRATED 20-PAGE OVERVIEW, ΕΙΚΟΝΟΓΡΑΦΗΜΕΝΗ ΠΑΡΟΥΣΙΑΣΗ</text>
+  <text x="64" y="38" fill="#f6fbff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="14.6" font-weight="700" letter-spacing="-0.1">Featured Illustrated Presentation (EL &amp; EN Editions)</text>
+  <text x="64" y="54" fill="#9deaff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="11.3" font-weight="600">Εικονογραφημένη Παρουσίαση: Artificial Intelligence Desktop Pro (Έκδοση 3)</text>
+  <rect x="784" y="20" width="80" height="24" rx="10" fill="#00e5ff" fill-opacity="0.15" stroke="#00e5ff" stroke-opacity="0.52" stroke-width="1" />
+  <text x="824.0" y="35.6" text-anchor="middle" fill="#eef9ff" font-family="Consolas, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" font-weight="700">EL &amp; EN</text>
+</svg>
