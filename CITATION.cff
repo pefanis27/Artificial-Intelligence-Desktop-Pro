@@ -24,7 +24,7 @@ identifiers:
     value: "https://huggingface.co/spaces/pefanis27/Artificial-Intelligence-Desktop-Pro"
     description: "Companion Hugging Face Space (Version 3)"
   - type: url
-    value: "https://www.youtube.com/watch?v=OPjonaiCTcI"
+    value: "https://www.youtube.com/watch?v=RZoWCQehVuw"
     description: "Full 4K @ 60fps Presentation on YouTube (36 Chapters)"
 authors:
   - family-names: "Pefanis"
@@ -33,7 +33,7 @@ authors:
     email: "pefanis27@gmail.com"
     city: "Patras"
     country: "GR"
-abstract: "Independent commercial bilingual (EL & EN) Windows scientific environment currently under active development ahead of official Microsoft Store release. Copyright 2026 Evangelos V. Pefanis. All Rights Reserved. Unites 27 scientific modules, Explorable 50/50 Master 300 DPI bilingual monographs, the 3D Geometric Learning Theater (real 3D MLP + AdamW manifold unfolding and Multi-Head Self-Attention light arcs), the Multi-Threaded Compute & Real-Data AI Lab (GPU Roofline, Grad-CAM Vision, 1.42 GHz Spectral Waterfall with Incoherent De-Dispersion, Optimizer Race with Cosine Annealing, and 4-Bit NF4 Weight Quantization), the Interactive Timeline of Artificial Intelligence & Primary Literature (1943 to 2026) with 99 unique archival plates and verified DOIs, 8 Guided Scientific Discovery Missions, 300 DPI Experiment Cards, Frontier AI laboratories (Multimodal CLIP, World Models, Causal GNNs, Biomedical MRI Grad-CAM and AlphaFold 3, Earth PINNs, Edge Spiking LIF, Robotics 2-DOF, 6G OFDM, Federated Privacy, EU AI Act), Models Manager Computer Vision MLOps, local Python 3.12+ GPU laboratories (PyTorch 2, Keras 3, CUDA / DirectML), a local two-mode 4K @ 60fps video library with 10-language subtitles, 1.42 GHz Radio Astronomy, 3D Quantum Bloch Sphere circuits, and original study music."
+abstract: "Independent commercial bilingual (EL & EN) Windows scientific environment currently under active development ahead of official Microsoft Store release. Copyright 2026 Evangelos V. Pefanis. All Rights Reserved. Unites 27 scientific modules, Explorable 50/50 Master 300 DPI bilingual monographs, the 3D Geometric Learning Theater (real 3D MLP + AdamW manifold unfolding and Multi-Head Self-Attention light arcs), the Multi-Threaded Compute & Real-Data AI Lab (GPU Roofline, Grad-CAM Vision, 1.42 GHz Spectral Waterfall with Incoherent De-Dispersion, Optimizer Race with Cosine Annealing, and 4-Bit NF4 Weight Quantization), the Interactive Timeline of Artificial Intelligence & Primary Literature (1943 to 2026) with 120 unique archival plates and verified DOIs, 8 Guided Scientific Discovery Missions, 300 DPI Experiment Cards, Frontier AI laboratories (Multimodal CLIP, World Models, Causal GNNs, Biomedical MRI Grad-CAM and AlphaFold 3, Earth PINNs, Edge Spiking LIF, Robotics 2-DOF, 6G OFDM, Federated Privacy, EU AI Act), Models Manager Computer Vision MLOps, local Python 3.12+ GPU laboratories (PyTorch 2, Keras 3, CUDA / DirectML), a local two-mode 4K @ 60fps video library with 10-language subtitles, 1.42 GHz Radio Astronomy, 3D Quantum Bloch Sphere circuits, and original study music."
 keywords:
   - "Artificial Intelligence"
   - "Deep Learning"

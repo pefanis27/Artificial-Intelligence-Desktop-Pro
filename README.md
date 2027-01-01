@@ -11,7 +11,7 @@
     <a href="https://huggingface.co/spaces/pefanis27/Artificial-Intelligence-Desktop-Pro"><img src="https://img.shields.io/badge/Hugging_Face-Space_Pro_3-f59e0b?style=flat-square&labelColor=061534" alt="Hugging Face Space" /></a>
   </p>
   <p>
-    <a href="https://www.youtube.com/watch?v=OPjonaiCTcI"><img src="https://img.shields.io/badge/YouTube_4K60-Full_Presentation_36_Chapters-dc2626?style=flat-square&labelColor=061534&logo=youtube&logoColor=ffffff" alt="Full 4K @ 60fps Presentation on YouTube" /></a>
+    <a href="https://www.youtube.com/watch?v=RZoWCQehVuw"><img src="https://img.shields.io/badge/YouTube_4K60-Full_Presentation_36_Chapters-dc2626?style=flat-square&labelColor=061534&logo=youtube&logoColor=ffffff" alt="Full 4K @ 60fps Presentation on YouTube" /></a>
     <a href="https://doi.org/10.5281/zenodo.25408566"><img src="https://img.shields.io/badge/Zenodo_Concept-10.5281%2Fzenodo.25408566-0284c7?style=flat-square&labelColor=061534" alt="Zenodo Concept DOI" /></a>
     <a href="https://doi.org/10.5281/zenodo.25408567"><img src="https://img.shields.io/badge/Zenodo_Version_3-10.5281%2Fzenodo.25408567-0ea5e9?style=flat-square&labelColor=061534" alt="Zenodo Version 3 DOI" /></a>
     <a href="https://orcid.org/0009-0001-9983-0156"><img src="https://img.shields.io/badge/ORCID-0009%E2%80%900001%E2%80%909983%E2%80%900156-84cc16?style=flat-square&labelColor=061534" alt="ORCID" /></a>
@@ -82,8 +82,8 @@
     <td width="50%" align="center" valign="top">
       <img src="./assets/github/gallery-timeline-el.jpg" alt="Interactive Timeline of Artificial Intelligence (1943 to 2026)" width="100%" />
       <br /><strong>Interactive Timeline of Artificial Intelligence (1943 to 2026)</strong>
-      <br /><sub>Guided Era Tour, 99 unique historical plates, era filters, decade jumps &amp; verified DOIs</sub>
-      <br /><sub>Διαδραστική Χρονογραμμή 99 πηγών με Ξενάγηση Εποχών, φίλτρα δεκαετιών &amp; Πρωτογενείς Πηγές</sub>
+      <br /><sub>Guided Era Tour, 120 unique historical plates, era filters, decade jumps &amp; verified DOIs</sub>
+      <br /><sub>Διαδραστική Χρονογραμμή 120 πηγών με Ξενάγηση Εποχών, φίλτρα δεκαετιών &amp; Πρωτογενείς Πηγές</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="./assets/github/gallery-compute-lab.jpg" alt="Multi-Threaded Compute Lab and Real-Time GPU Roofline" width="100%" />
@@ -151,17 +151,17 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://www.youtube.com/watch?v=OPjonaiCTcI">
+      <a href="https://www.youtube.com/watch?v=RZoWCQehVuw">
         <img src="./assets/github/youtube-demo-cover-en.jpg" alt="Full 4K @ 60fps Presentation of Artificial Intelligence Desktop Pro Version 3 (English Cover)" width="100%" />
       </a>
-      <br /><strong><a href="https://www.youtube.com/watch?v=OPjonaiCTcI">Full 4K @ 60fps Presentation on YouTube (English)</a></strong>
+      <br /><strong><a href="https://www.youtube.com/watch?v=RZoWCQehVuw">Full 4K @ 60fps Presentation on YouTube (English)</a></strong>
       <br /><sub>36 indexed chapters spanning all 27 modules, 3D studios, live Python execution &amp; active music</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://www.youtube.com/watch?v=OPjonaiCTcI">
+      <a href="https://www.youtube.com/watch?v=RZoWCQehVuw">
         <img src="./assets/github/youtube-demo-cover-el.jpg" alt="Πλήρης Παρουσίαση 4K @ 60fps του Artificial Intelligence Desktop Pro Έκδοση 3 (Ελληνικό Εξώφυλλο)" width="100%" />
       </a>
-      <br /><strong><a href="https://www.youtube.com/watch?v=OPjonaiCTcI">Πλήρης Παρουσίαση 4K @ 60fps στο YouTube (Ελληνικά)</a></strong>
+      <br /><strong><a href="https://www.youtube.com/watch?v=RZoWCQehVuw">Πλήρης Παρουσίαση 4K @ 60fps στο YouTube (Ελληνικά)</a></strong>
       <br /><sub>36 χρονισμένα κεφάλαια με ελληνικούς και αγγλικούς υποτίτλους, ζωντανά στούντιο &amp; κώδικα Python</sub>
     </td>
   </tr>
@@ -227,7 +227,7 @@
 </table>
 
 * **Official Product Showcase Website (`EL & EN`) & GitHub Pages:** https://ai-desktop-pro.pages.dev/, https://ai-desktop-pro.pages.dev/?lang=el, and https://pefanis27.github.io/Artificial-Intelligence-Desktop-Pro/
-* **Full 4K @ 60fps Video Presentation (YouTube, 36 Chapters):** https://www.youtube.com/watch?v=OPjonaiCTcI and https://www.youtube.com/@Creating.Software.Projects
+* **Full 4K @ 60fps Video Presentation (YouTube, 36 Chapters):** https://www.youtube.com/watch?v=RZoWCQehVuw and https://www.youtube.com/@Creating.Software.Projects
 * **Hugging Face Space (Desktop Pro Version 3):** https://huggingface.co/spaces/pefanis27/Artificial-Intelligence-Desktop-Pro
 * **Zenodo Concept DOI (All Versions) & Version 3 Archival Record:** https://doi.org/10.5281/zenodo.25408566 and https://doi.org/10.5281/zenodo.25408567
 * **Companion Published Open Desktop Edition (Microsoft Store `9N9HP8H36KK4`) & Open Platform:** https://apps.microsoft.com/detail/9n9hp8h36kk4?hl=en-US&gl=US, https://artificial-intelligence-uop.pages.dev/, and https://github.com/pefanis27/Artificial-Intelligence
